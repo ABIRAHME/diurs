@@ -1,0 +1,14 @@
+{
+  "name": "diurs/website",
+  "description": "DIU Research Society website and admin dashboard",
+  "type": "project",
+  "license": "proprietary",
+  "require": {
+    "php": ">=8.2",
+    "phpmailer/phpmailer": "^6.10"
+  },
+  "config": {
+    "sort-packages": true,
+    "vendor-dir": "storage/vendor"
+  }
+}

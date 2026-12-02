@@ -1,0 +1,7 @@
+.env
+/storage/vendor/
+/vendor/
+/node_modules/
+.DS_Store
+/storage/*
+!/storage/.htaccess

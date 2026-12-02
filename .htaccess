@@ -1,0 +1,13 @@
+Options -Indexes
+<FilesMatch "^(\.env(\..*)?|\.user\.ini|composer\.(json|lock)|package(-lock)?\.json|tailwind\.config\.js)$">
+  Require all denied
+</FilesMatch>
+# Apache fallback routing works with the current localhost server, which
+# does not load mod_rewrite.
+FallbackResource /diurs/index.php
+php_value upload_max_filesize 8M
+php_value post_max_size 68M
+php_value max_file_uploads 10
+php_value max_execution_time 180
+php_value max_input_time 180
+php_value memory_limit 256M
