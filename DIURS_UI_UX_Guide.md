@@ -227,11 +227,17 @@ The navbar must be identical on every public page.
 
 ## Desktop
 
-Suggested:
+Current navigation structure:
 
 ``` text
-[DIURS Logo]   Home  About  Events  Research  Gallery  Team  Partners  Contact   [Join]
+[DIURS Logo]   Home  About  Advisory Body ▾  Executive Committee  Events  Contact   [Student Portal]
+                         ├─ Founder & Advisor
+                         ├─ Convener
+                         └─ Advisory Panel
 ```
+
+Founder & Advisor, Convener and Advisory Panel each open a dedicated page.
+Do not use a Chief Advisor entry in the Advisory Body menu.
 
 Behavior:
 

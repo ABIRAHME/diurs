@@ -240,9 +240,16 @@ if ($path === '/') {
     $title = 'About DIURS | DIU Research Society';
     $description = 'Learn about DIURS, its establishment, mission and vision for a vibrant student research culture at Daffodil International University.';
 } elseif ($path === '/advisory-body/chief-advisor') {
-    $page = 'chief-advisor';
-    $title = 'Chief Advisor | DIU Research Society';
-    $description = 'Meet the founder and convener supporting the DIU Research Society.';
+    header('Location: ' . $basePath . '/advisory-body/founder-advisor', true, 301);
+    exit;
+} elseif ($path === '/advisory-body/founder-advisor') {
+    $page = 'founder-advisor';
+    $title = 'Founder & Advisor | DIU Research Society';
+    $description = 'Meet Md. Salman Sohel, founder and advisor of the DIU Research Society.';
+} elseif ($path === '/advisory-body/convener') {
+    $page = 'convener';
+    $title = 'Convener | DIU Research Society';
+    $description = 'Meet Md. Khaled Sifullah, convener of the DIU Research Society.';
 } elseif ($path === '/advisory-body/advisory-panel') {
     $page = 'advisory-panel';
     $title = 'Advisory Panel | DIU Research Society';

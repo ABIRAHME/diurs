@@ -29,9 +29,10 @@
         <a class="nav-link <?= $page === 'home' ? 'is-active' : '' ?>" href="<?= $url('/') ?>" <?= $page === 'home' ? 'aria-current="page"' : '' ?>>Home</a>
         <a class="nav-link <?= $page === 'about' ? 'is-active' : '' ?>" href="<?= $url('/about-us') ?>" <?= $page === 'about' ? 'aria-current="page"' : '' ?>>About</a>
         <details class="nav-dropdown">
-          <summary class="nav-link nav-dropdown-toggle <?= $page === 'chief-advisor' ? 'is-active' : '' ?>">Advisory Body</summary>
+          <summary class="nav-link nav-dropdown-toggle <?= in_array($page, ['founder-advisor', 'convener', 'advisory-panel'], true) ? 'is-active' : '' ?>">Advisory Body</summary>
           <div class="nav-dropdown-menu">
-            <a href="<?= $url('/advisory-body/chief-advisor') ?>" <?= $page === 'chief-advisor' ? 'aria-current="page"' : '' ?>>Chief Advisor</a>
+            <a href="<?= $url('/advisory-body/founder-advisor') ?>" <?= $page === 'founder-advisor' ? 'aria-current="page"' : '' ?>>Founder &amp; Advisor</a>
+            <a href="<?= $url('/advisory-body/convener') ?>" <?= $page === 'convener' ? 'aria-current="page"' : '' ?>>Convener</a>
             <a href="<?= $url('/advisory-body/advisory-panel') ?>" <?= $page === 'advisory-panel' ? 'aria-current="page"' : '' ?>>Advisory Panel</a>
           </div>
         </details>
@@ -58,8 +59,10 @@
       <?php require __DIR__ . '/../public/event-detail.php'; ?>
     <?php elseif ($page === 'about'): ?>
       <?php require __DIR__ . '/../public/about.php'; ?>
-    <?php elseif ($page === 'chief-advisor'): ?>
-      <?php require __DIR__ . '/../public/chief-advisor.php'; ?>
+    <?php elseif ($page === 'founder-advisor'): ?>
+      <?php require __DIR__ . '/../public/founder-advisor.php'; ?>
+    <?php elseif ($page === 'convener'): ?>
+      <?php require __DIR__ . '/../public/convener.php'; ?>
     <?php elseif ($page === 'advisory-panel'): ?>
       <?php require __DIR__ . '/../public/advisory-panel.php'; ?>
     <?php elseif ($page === 'executive-committee'): ?>
